@@ -180,9 +180,6 @@ kushnanole433@gmail.com
   <img alt="github-snake" src="https://raw.githubusercontent.com/Kruxhna/Kruxhna/output/github-snake.svg" />
 </picture>
 
-<h2><img src="https://github.com/user-attachments/assets/2a8442f7-6660-4671-8d55-6f89ef9fb37d" width="32px"> A Little Brain Teaser:</h2>
-
-If you've made it this far, here's something [special](https://gist.github.com/Kruxhna/4791099196b95935e18c8752e4346fb5) for the curious minds or even [this](https://gist.github.com/Kruxhna/8b0ef6dcc56565adaacabc3984731300.js) if you don't have a life 🧠
 
 
 
